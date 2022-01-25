@@ -1,5 +1,3 @@
-# Jupyter Notebooks
-
 Although Jupyter Notebook is designed primarily for data analysts, I think there are other use cases in which it can be an effective method of distributing Python code and associated documentation in a single *.ipynb* file. There are other editors we can use to handle *.ipynb* files: JupyterLab, [Deepnote](https://deepnote.com/) and Visual Studio Code (with the right extensions) are just a few I've tried.
 
 Jupyter Notebook is essentially a markdown editor with an embedded Python interpreter that executes whatever code is included in a document. All the code within a document can be run as a single Python script, but it's possible to run the contents of specific code blocks.
